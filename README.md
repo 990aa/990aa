@@ -1,6 +1,6 @@
 <div align="center">
 
-### Machine Learning Engineer | Data Scientist | Cross-Platform Developer
+### Researcher & Developer | Deep Learning · Data Science · Cross-Platform Applications
 
 [![GitHub followers](https://img.shields.io/github/followers/990aa?style=social)](https://github.com/990aa)
 [![Hugging Face](https://img.shields.io/badge/🤗-Hugging%20Face-yellow)](https://huggingface.co/a-01a)
@@ -12,11 +12,6 @@
 ## About Me
 
 I **architect machine learning pipelines** and **cross-platform applications**. My work spans modeling with LSTMs, transfer learning, and implementing algorithms deployed via FastAPI microservices.
-
-**Current Focus:**
-* Training **convolutional architectures** for computer vision and **transformer-based models** for NLP.
-* Building LLM applications with **LangChain** and **LlamaIndex**.
-* Fine-tuning pre-trained models and developing high-performance analytics systems.
 
 ---
 
