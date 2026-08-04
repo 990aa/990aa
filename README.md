@@ -1,8 +1,7 @@
 <div align="center">
 
-### Researcher & Developer | Deep Learning · Data Science · Cross-Platform Applications
+### Deep Learning Researcher & Developer
 
-[![GitHub followers](https://img.shields.io/github/followers/990aa?style=social)](https://github.com/990aa)
 [![Hugging Face](https://img.shields.io/badge/🤗-Hugging%20Face-yellow)](https://huggingface.co/a-01a)
 
 </div>
