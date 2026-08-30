@@ -2,8 +2,6 @@
 
 ### Deep Learning Researcher
 
-[![Hugging Face](https://img.shields.io/badge/🤗-Hugging%20Face-yellow)](https://huggingface.co/a-01a)
-
 </div>
 
 ---
