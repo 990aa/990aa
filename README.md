@@ -8,7 +8,7 @@
 
 ## About Me
 
-I work across deep learning, optimization, and applied AI systems — building custom models, exploring research problems, and developing practical ML tooling.
+I am a fully independent researcher. I work across deep learning, optimization, and applied AI systems — building custom models, exploring research problems, and developing practical ML tooling.
 
 ---
 
