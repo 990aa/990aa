@@ -39,12 +39,3 @@ I am a fully independent researcher. I work across deep learning, optimization, 
 | PostgreSQL | SQLite | MongoDB | Prometheus | Grafana |
 
 ---
-
-## Connect With Me
-
-<p align="left">
-<a href="https://github.com/990aa"><img src="https://img.shields.io/badge/GitHub-990aa-181717?style=for-the-badge&logo=github" alt="GitHub"/></a>
-<a href="https://huggingface.co/a-01a"><img src="https://img.shields.io/badge/🤗%20Hugging%20Face-a--01a-FFD21E?style=for-the-badge" alt="Hugging Face"/></a>
-<a href="https://www.linkedin.com/in/01ahad/"><img src="https://img.shields.io/badge/LinkedIn-01ahad-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<a href="mailto:099ahadabdul@gmail.com"><img src="https://img.shields.io/badge/Email-099ahadabdul@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-</p>
