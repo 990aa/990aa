@@ -1,14 +1,9 @@
 <div align="center">
-
-### Deep Learning Researcher
-
 </div>
-
----
 
 ## About Me
 
-I am a fully independent researcher. I work across deep learning, optimization, and applied AI systems — building custom models, exploring research problems, and developing practical ML tooling.
+I am an independent researcher. I work across machine learning theory, deep learning and optimization.
 
 ---
 
@@ -16,9 +11,9 @@ I am a fully independent researcher. I work across deep learning, optimization, 
 
 ### Languages
 
-| <a href="https://www.python.org/" target="_blank"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" alt="Python" width="48" height="48"/></a> | <a href="https://www.rust-lang.org/" target="_blank"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/rust/rust-original.svg" alt="Rust" width="48" height="48"/></a> | <a href="https://dart.dev/" target="_blank"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/dart/dart-original.svg" alt="Dart" width="48" height="48"/></a> | <a href="https://www.iso.org/standard/76583.html" target="_blank"><img src="https://img.shields.io/badge/SQL-336791?style=for-the-badge" alt="SQL" height="30"/></a> |
-| --- | --- | --- | --- | 
-| Python | Rust | Dart | SQL |
+| <a href="https://www.python.org/" target="_blank"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" alt="Python" width="48" height="48"/></a> | <a href="https://www.iso.org/standard/76583.html" target="_blank"><img src="https://img.shields.io/badge/SQL-336791?style=for-the-badge" alt="SQL" height="30"/></a> |
+| --- | --- | 
+| Python | SQL |
 
 ### Deep Learning
 
